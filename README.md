@@ -1,8 +1,8 @@
 # sumbul-kitap-kurdu-sahaf
 <h1>## 9. Hafta - Grid Garden</h1> 
-### harunay73
+### harunay73 <br>
 <img width="1897" height="1031" alt="Ekran görüntüsü 2026-12-28 002434" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> <br>
-### Enes-T1
+### Enes-T1 <br>
 <img width="1897" height="1031" alt="Grid-Garden_Enes.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
 <h1>## 10. Hafta - Erişilebilirlik raporu</h1> 
@@ -34,7 +34,7 @@ Figma: https://www.figma.com/design/wJuz32I7CwIwxmD3yK80na/Untitled?node-id=0-1&
 
 <h4>Kötü istem:</h4>  "iletişim formu yap"
 
-<h4>İyi istem:</h4> "İkinci el kitapçı sitem (Kitap Kurdu Sahaf) için HTML ve CSS ile bir iletişim formu kodu yaz. Ad, e-posta ve mesaj alanları olsun; her alanın label'ı olsun ve alanlar zorunlu olsun. Telefonda taşmasın, klavyeyle kullanılabilsin. Renkler: --ana #1F4D3A, --zemin #F3F6F4, --yazi #1D2B24. GitHub Pages'te sunucu olmadığı için form gerçekten gönderiyormuş gibi davranmasın." 
+<h4>İyi istem:</h4> "İkinci el kitapçı sitem (Kitap Kurdu Sahaf) için HTML ve CSS ile bir iletişim formu kodu yaz. Ad, e-posta ve mesaj alanları olsun; her alanın label'ı olsun ve alanlar zorunlu olsun. Telefonda taşmasın, klavyeyle kullanılabilsin. Renkler: --ana #1F4D3A, --zemin #F3F6F4, --yazi #1D2B24. GitHub Pages'te sunucu olmadığı için form gerçekten gönderiyormuş gibi davranmasın." <br>
 <br>
 
 | Ölçüt | Kötü | İyi |
