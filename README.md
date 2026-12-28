@@ -5,6 +5,12 @@
 ### Enes-T1
 <img width="1897" height="1031" alt="Grid-Garden_Enes.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
+### kaanozlem9
+<img width="1897" height="1031" alt="Grid-Garden-kaan.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
+<br>
+### Ardaa-y
+<img width="1897" height="1031" alt="grid-garden-arda.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
+<br>
 <h1>## 10. Hafta - Erişilebilirlik raporu</h1> 
 Erişilebilirlik puanı: 100 <br>
 İlk tarama: Best Practices 96, SEO 90vicon.ico 404 hatası giderildi. <br>
