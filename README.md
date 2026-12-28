@@ -1,17 +1,17 @@
 # sumbul-kitap-kurdu-sahaf
-<h1>## 9. hafta - Grid Garden</h1> 
+<h1>## 9. Hafta - Grid Garden</h1> 
 ### harunay73
 <img width="1897" height="1031" alt="Ekran görüntüsü 2026-12-28 002434" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> <br>
 ### Enes-T1
 <img width="1897" height="1031" alt="Grid-Garden_Enes.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
-<h1>## 10. hafta - Erişilebilirlik raporu</h1> 
+<h1>## 10. Hafta - Erişilebilirlik raporu</h1> 
 Erişilebilirlik puanı: 100 <br>
 İlk tarama: Best Practices 96, SEO 90vicon.ico 404 hatası giderildi. <br>
 Düzeltme sonrası: Best Practices 100, SEO 100 
 
 <br>
-<h3>Düzelttiklerimiz:</h3> <br>
+<h3>Düzelttiklerimiz:</h3> 
 1. Meta açıklama eklendi. <br>
 2. Site simgesi eklenerek favicon.ico 404 hatası giderildi. <br>
 3. Klavyeyle gezinme için odak çerçevesi eklendi.
@@ -20,7 +20,7 @@ Düzeltme sonrası: Best Practices 100, SEO 100
 <img width="1917" height="1198" alt="Ekran görüntüsü 2026-12-28 053258" src="https://github.com/user-attachments/assets/6cca120c-3a17-41b4-9c2d-c7bce927a594" />
 <h2>Düzeltme sonrası:</h2> 
 <img width="696" height="1053" alt="Ekran görüntüsü 2026-12-28 053837" src="https://github.com/user-attachments/assets/501f9f4a-e0d4-4f2c-afc0-732b7ccdba10" />
-<h1>## 11. hafta - Tasarım</h1> 
+<h1>## 11. Hafta - Tasarım</h1> 
 Figma: https://www.figma.com/design/wJuz32I7CwIwxmD3yK80na/Untitled?node-id=0-1&t=OHD1wtW8uDhugaX4-1
 
 Tasarım:
@@ -29,7 +29,7 @@ Tasarım:
 
 Site:
 <img width="1317" height="180" alt="image" src="https://github.com/user-attachments/assets/33f4a438-0c8f-4849-aeac-85e3c4aae241" />
-<h1>## 12. hafta - İstem karşılaştırması</h1> 
+<h1>## 12. Hafta - İstem karşılaştırması</h1> 
 
 Kötü istem: "iletişim formu yap"
 
