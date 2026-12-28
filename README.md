@@ -38,7 +38,7 @@ Figma: https://www.figma.com/design/wJuz32I7CwIwxmD3yK80na/Untitled?node-id=0-1&
 <img width="1317" height="180" alt="image" src="https://github.com/user-attachments/assets/33f4a438-0c8f-4849-aeac-85e3c4aae241" />
 <h1>## 12. Hafta - İstem karşılaştırması</h1> 
 
-<h4>Kötü istem:</h4>  İiletişim formu yap"
+<h4>Kötü istem:</h4>  "İletişim formu yap"
 
 <h4>İyi istem:</h4> "İkinci el kitapçı sitem (Kitap Kurdu Sahaf) için HTML ve CSS ile bir iletişim formu kodu yaz. Ad, e-posta ve mesaj alanları olsun; her alanın label'ı olsun ve alanlar zorunlu olsun. Telefonda taşmasın, klavyeyle kullanılabilsin. Renkler: --ana #1F4D3A, --zemin #F3F6F4, --yazi #1D2B24. GitHub Pages'te sunucu olmadığı için form gerçekten gönderiyormuş gibi davranmasın." <br>
 <br>
