@@ -11,7 +11,7 @@
 <h4>### Ardaa-y</h4> 
 <img width="1897" height="1031" alt="grid-garden-arda.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
-<h1>## 10. Hafta - Erişilebilirlik raporu</h1> 
+<h1>## 10. Hafta - Erişilebilirlik Raporu</h1> 
 <strong>Erişilebilirlik puanı:</strong>  100 <br>
 <strong>İlk tarama:</strong>  Best Practices 96, SEO 90 ve favicon.ico 404 hatası  <br>
 <strong>Düzeltme sonrası:</strong>  Best Practices 100, SEO 100 ve favicon.ico 404 hatası giderildi.
@@ -36,7 +36,7 @@ Figma: https://www.figma.com/design/wJuz32I7CwIwxmD3yK80na/Untitled?node-id=0-1&
 
 <h3>Site: </h3>
 <img width="1317" height="180" alt="image" src="https://github.com/user-attachments/assets/33f4a438-0c8f-4849-aeac-85e3c4aae241" />
-<h1>## 12. Hafta - İstem karşılaştırması</h1> 
+<h1>## 12. Hafta - İstem Karşılaştırması</h1> 
 
 <h4>Kötü istem:</h4>  "İletişim formu yap"
 
