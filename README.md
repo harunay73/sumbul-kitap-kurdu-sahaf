@@ -1,10 +1,8 @@
 # sumbul-kitap-kurdu-sahaf
 <h1>## 9. Hafta - Grid Garden</h1> 
 ### harunay73
-<br>
 <img width="1897" height="1031" alt="Ekran görüntüsü 2026-12-28 002434" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> <br>
 ### Enes-T1
-<br>
 <img width="1897" height="1031" alt="Grid-Garden_Enes.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
 <h1>## 10. Hafta - Erişilebilirlik raporu</h1> 
