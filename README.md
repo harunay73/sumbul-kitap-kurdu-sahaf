@@ -13,7 +13,7 @@
 <br>
 <h1>## 10. Hafta - Erişilebilirlik raporu</h1> 
 Erişilebilirlik puanı: 100 <br>
-İlk tarama: Best Practices 96, SEO 90vicon.ico 404 hatası giderildi. <br>
+İlk tarama: Best Practices 96, SEO 90 ve favicon.ico 404 hatası giderildi. <br>
 Düzeltme sonrası: Best Practices 100, SEO 100 
 
 <br>
