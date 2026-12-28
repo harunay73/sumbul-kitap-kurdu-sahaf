@@ -1,14 +1,14 @@
 # sumbul-kitap-kurdu-sahaf
 <h1>## 9. Hafta - Grid Garden</h1> 
-<h5>### harunay73</h5> 
+<h4>### harunay73</h4> 
 <img width="1897" height="1031" alt="Ekran görüntüsü 2026-12-28 002434" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> <br>
-<h5>### Enes-T1</h5> 
+<h4>### Enes-T1</h4> 
 <img width="1897" height="1031" alt="Grid-Garden_Enes.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
-<h5>### kaanozlem9</h5> 
+<h4>### kaanozlem9</h4> 
 <img width="1897" height="1031" alt="Grid-Garden-kaan.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
-<h5>### Ardaa-y</h5> 
+<h4>### Ardaa-y</h4> 
 <img width="1897" height="1031" alt="grid-garden-arda.png" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" /> 
 <br>
 <h1>## 10. Hafta - Erişilebilirlik raporu</h1> 
