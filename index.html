@@ -73,7 +73,22 @@
     </aside>
   </div>
 
-  <footer id="iletisim" class="alt-bilgi">
+  <section id="iletisim" class="iletisim">
+    <h2>İletişim</h2>
+    <p>Merak ettiğiniz kitaplar için mesaj formu. Bu demo sürümünde mesaj gönderilmez.</p>
+    <form onsubmit="event.preventDefault(); document.getElementById('form-bilgi').textContent = 'Form kontrol edildi. Demo olduğu için mesaj gönderilmedi.';">
+      <label for="ad">Adınız soyadınız</label>
+      <input type="text" id="ad" name="ad" autocomplete="name" required oninput="this.setCustomValidity(this.value.trim() ? '' : 'Bu alan boş bırakılamaz.')">
+      <label for="eposta">E-posta adresiniz</label>
+      <input type="email" id="eposta" name="eposta" autocomplete="email" required>
+      <label for="mesaj">Mesajınız</label>
+      <textarea id="mesaj" name="mesaj" rows="5" required oninput="this.setCustomValidity(this.value.trim() ? '' : 'Bu alan boş bırakılamaz.')"></textarea>
+      <button type="submit">Mesajı kontrol et</button>
+      <p id="form-bilgi" role="status"></p>
+    </form>
+  </section>
+
+  <footer class="alt-bilgi">
     <p>Kitap Kurdu Sahaf. Firma ve kişiler hayalidir, ders projesi için hazırlanmıştır.</p>
   </footer>
 

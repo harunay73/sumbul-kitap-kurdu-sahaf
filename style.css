@@ -47,3 +47,10 @@ h1, h2 { font-family: var(--baslik-font); }
 
 /* Klavyeyle gezinirken seçili öğe belli olsun */
 a:focus-visible, input:focus-visible, select:focus-visible, button:focus-visible { outline: 3px solid #e09a00; outline-offset: 2px; }
+
+/* 12. hafta: iletişim formu */
+.iletisim { max-width: 600px; margin: 0 auto; padding: 24px 16px 40px; }
+.iletisim label { display: block; font-weight: bold; margin-top: 16px; }
+.iletisim input, .iletisim textarea { width: 100%; padding: 10px; font: inherit; border: 2px solid var(--ana); border-radius: 6px; }
+.iletisim textarea { resize: vertical; }
+.iletisim button { margin-top: 16px; padding: 10px 24px; font: inherit; background: var(--ana); color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
