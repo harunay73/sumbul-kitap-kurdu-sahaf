@@ -22,18 +22,19 @@ Düzeltme sonrası: Best Practices 100, SEO 100
 <img width="696" height="1053" alt="Ekran görüntüsü 2026-12-28 053837" src="https://github.com/user-attachments/assets/501f9f4a-e0d4-4f2c-afc0-732b7ccdba10" />
 <h1>## 11. Hafta - Tasarım</h1> 
 Figma: https://www.figma.com/design/wJuz32I7CwIwxmD3yK80na/Untitled?node-id=0-1&t=OHD1wtW8uDhugaX4-1
+<br>
 
-Tasarım:
+<h3>Tasarım: </h3>
 <img width="870" height="152" alt="image" src="https://github.com/user-attachments/assets/1bccef78-96c3-4f1f-bb87-92d668ac3a03" />
 
 
-Site:
+<h3>Site: </h3>
 <img width="1317" height="180" alt="image" src="https://github.com/user-attachments/assets/33f4a438-0c8f-4849-aeac-85e3c4aae241" />
 <h1>## 12. Hafta - İstem karşılaştırması</h1> 
 
-Kötü istem: "iletişim formu yap"
+<h4>Kötü istem:</h4>  "iletişim formu yap"
 
-İyi istem: "İkinci el kitapçı sitem (Kitap Kurdu Sahaf) için HTML ve CSS ile bir iletişim formu kodu yaz. Ad, e-posta ve mesaj alanları olsun; her alanın label'ı olsun ve alanlar zorunlu olsun. Telefonda taşmasın, klavyeyle kullanılabilsin. Renkler: --ana #1F4D3A, --zemin #F3F6F4, --yazi #1D2B24. GitHub Pages'te sunucu olmadığı için form gerçekten gönderiyormuş gibi davranmasın."
+<h4>İyi istem:</h4> "İkinci el kitapçı sitem (Kitap Kurdu Sahaf) için HTML ve CSS ile bir iletişim formu kodu yaz. Ad, e-posta ve mesaj alanları olsun; her alanın label'ı olsun ve alanlar zorunlu olsun. Telefonda taşmasın, klavyeyle kullanılabilsin. Renkler: --ana #1F4D3A, --zemin #F3F6F4, --yazi #1D2B24. GitHub Pages'te sunucu olmadığı için form gerçekten gönderiyormuş gibi davranmasın."
 
 | Ölçüt | Kötü | İyi |
 |---|---|---|
