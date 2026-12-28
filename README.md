@@ -2,6 +2,8 @@
 ## 9. hafta - Grid Garden
 ### harunay73
 <img width="1897" height="1031" alt="Ekran görüntüsü 2026-12-28 002434" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" />
+### Enes-T1
+<img width="1897" height="1031" alt="Ekran görüntüsü 2026-12-28 002434" src="https://github.com/user-attachments/assets/153cf9ca-189b-474b-9d0e-672bb424bc5a" />
 ## 10. hafta - Erişilebilirlik raporu
 Erişilebilirlik puanı: 100
 İlk tarama: Best Practices 96, SEO 90
