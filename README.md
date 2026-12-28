@@ -24,3 +24,30 @@ Tasarım:
 
 Site:
 <img width="1317" height="180" alt="image" src="https://github.com/user-attachments/assets/33f4a438-0c8f-4849-aeac-85e3c4aae241" />
+## 12. hafta - İstem karşılaştırması
+
+Kötü istem: "iletişim formu yap"
+
+İyi istem: "İkinci el kitapçı sitem (Kitap Kurdu Sahaf) için HTML ve CSS ile bir iletişim formu kodu yaz. Ad, e-posta ve mesaj alanları olsun; her alanın label'ı olsun ve alanlar zorunlu olsun. Telefonda taşmasın, klavyeyle kullanılabilsin. Renkler: --ana #1F4D3A, --zemin #F3F6F4, --yazi #1D2B24. GitHub Pages'te sunucu olmadığı için form gerçekten gönderiyormuş gibi davranmasın."
+
+| Ölçüt | Kötü | İyi |
+|---|---|---|
+| Her alanda label | Var | Var |
+| Zorunlu alanlar | Var | Var |
+| Site renkleri | Yok | Var (ek renkler de var) |
+| Sahte gönderim yapmıyor | Denenmedi | Var |
+| Siteye doğrudan uyuyor | Hayır | Hayır |
+
+### Denetim raporu
+| Hata | Düzeltme |
+|---|---|
+| Olmayan "sipariş" hizmetinden söz ediyor | Metin değiştirildi |
+| Ayrı sayfa olarak yazılmış | Ana sayfaya bölüm olarak eklendi |
+| style.css adı sitenin stilini ezecekti | Stil mevcut dosyanın sonuna eklendi |
+| body, button, header gibi genel seçiciler | Yalnız form bölümüne sınırlandı |
+| Arial, sitenin yazı tipiyle uyumsuz | Sitenin yazı tipi kullanıldı |
+| Yalnız boşluk yazınca form geçiyor | Boşluk kontrolü eklendi |
+| Gereksiz checkValidity kodu | Kaldırıldı |
+
+Kötü istemin sonucu:
+<img width="1917" height="1198" alt="Ekran görüntüsü 2026-12-28 102550" src="https://github.com/user-attachments/assets/010f3ac4-a033-4a3c-8b4c-1cab886d3303" />
